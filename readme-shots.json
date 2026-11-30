@@ -1,0 +1,26 @@
+{
+  "shots": [
+    {
+      "output": "docs/csv.svg",
+      "command": [
+        "unlocode-check",
+        "csv",
+        "examples/ports.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 80,
+      "title": "unlocode-check csv examples/ports.csv"
+    },
+    {
+      "output": "docs/code.svg",
+      "command": [
+        "unlocode-check",
+        "code",
+        "US NYC"
+      ],
+      "expect_exit": 0,
+      "cols": 50,
+      "title": "unlocode-check code 'US NYC'"
+    }
+  ]
+}
